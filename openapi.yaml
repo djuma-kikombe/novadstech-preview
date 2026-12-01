@@ -1,0 +1,55 @@
+openapi: 3.1.0
+info:
+  title: NovaDSTech Demonstration API
+  version: 0.1.0-preview
+  description: Static, non-operational contracts for the NovaDSTech public demonstration.
+servers:
+  - url: https://example.invalid/api/v1
+    description: Non-routable placeholder; no live API is connected.
+paths:
+  /problems:
+    get:
+      summary: List sanitized problem-discovery examples
+      operationId: listProblems
+      responses:
+        '200':
+          description: Sanitized examples
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Problem' }
+  /products:
+    get:
+      summary: List public product maturity summaries
+      operationId: listProducts
+      responses:
+        '200':
+          description: Public products
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Product' }
+  /outcomes:
+    get:
+      summary: List independently accepted, sanitized outcomes
+      operationId: listOutcomes
+      responses:
+        '200': { description: No outcomes are asserted by this preview }
+components:
+  schemas:
+    Problem:
+      type: object
+      required: [id, summary, evidenceStatus]
+      properties:
+        id: { type: string }
+        summary: { type: string }
+        evidenceStatus: { type: string, enum: [discovery, validated] }
+    Product:
+      type: object
+      required: [id, name, maturity]
+      properties:
+        id: { type: string }
+        name: { type: string }
+        maturity: { type: string }
