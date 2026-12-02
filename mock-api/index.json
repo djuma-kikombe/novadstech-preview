@@ -2,6 +2,7 @@
   "environment": "static-demonstration",
   "liveApi": false,
   "customerData": false,
-  "routes": ["/api/v1/problems", "/api/v1/nsdlc/requests", "/api/v1/products", "/api/v1/outcomes"],
+  "routes": ["/api/v1/problems", "/api/v1/nsdlc/requests", "/api/v1/products", "/api/v1/outcomes", "/api/v1/systemcare/offers", "/api/v1/systemcare/outcomes"],
+  "verifiedRevenueAud": 0,
   "message": "Mock metadata only. No API requests are executed by this GitHub Pages preview."
 }

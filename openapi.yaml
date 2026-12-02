@@ -50,6 +50,19 @@ paths:
       operationId: listOutcomes
       responses:
         '200': { description: No outcomes are asserted by this preview }
+  /systemcare/offers:
+    get:
+      summary: List the bounded SystemCare Lite validation offers
+      operationId: listSystemCareOffers
+      responses:
+        '200': { description: Public offer assumptions; not evidence of demand }
+  /systemcare/outcomes:
+    post:
+      summary: Validate an independently paid measurable outcome candidate
+      operationId: qualifySystemCareOutcome
+      responses:
+        '202': { description: Evidence accepted for review; revenue is not automatically recognized }
+        '400': { description: Payment, independence, safety or outcome evidence is incomplete }
 components:
   schemas:
     Problem:
