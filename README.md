@@ -4,6 +4,11 @@ This repository contains only the qualified static demonstration artifact publis
 
 It contains no production credentials, customer records, private engineering evidence, live authentication, payment processing, recovery operations, or connected financial data. API routes and business metrics shown by the interface are explicit mocks or user-adjustable scenarios.
 
-Source candidate: `02c5b422cd689d93d0ee15bc76614f28f1d8183d`
+Source candidate: `db05fc6cea28378a3d4fab9a122a8d375abd6fc8`
+
+The preview now exposes the implemented ten-phase NSDLC, its fifteen
+evidence-and-authority states, sanitized OpenAPI/mock contracts, and public
+problem-discovery and customer-outcome issue forms. Business outcome, revenue,
+and FFI claims remain evidence-gated and are not represented as achieved.
 
 Production authority: **not granted**.

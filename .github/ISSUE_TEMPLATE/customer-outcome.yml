@@ -1,0 +1,38 @@
+name: Verified customer outcome candidate
+description: Propose a measured outcome for independent evidence review.
+title: "[Outcome]: "
+labels: ["nsdlc:outcome-review"]
+body:
+  - type: input
+    id: request
+    attributes: {label: Request ID, placeholder: NDST-REQ-0001}
+    validations: {required: true}
+  - type: input
+    id: outcome
+    attributes: {label: Outcome ID, placeholder: NDST-OUT-0001}
+    validations: {required: true}
+  - type: input
+    id: metric
+    attributes: {label: Metric and unit, placeholder: Available storage (GiB)}
+    validations: {required: true}
+  - type: input
+    id: baseline
+    attributes: {label: Before measurement}
+    validations: {required: true}
+  - type: input
+    id: observed
+    attributes: {label: After measurement}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Sanitized evidence references}
+    validations: {required: true}
+  - type: checkboxes
+    id: acceptance
+    attributes:
+      label: Qualification
+      options:
+        - label: The customer accepted this measured outcome.
+          required: true
+        - label: No private customer data or unsupported revenue claim is included.
+          required: true

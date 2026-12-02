@@ -1,0 +1,41 @@
+name: NovaDSTech problem discovery
+description: Submit a real-world problem for evidence-based validation. Do not include secrets or sensitive personal data.
+title: "[Discovery]: "
+labels: ["nsdlc:discovery"]
+body:
+  - type: markdown
+    attributes:
+      value: "This intake creates a discovery candidate, not a commitment, authorization, certification, or production claim."
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: Describe the situation, who is affected, and why it matters.
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Existing evidence
+      description: Provide sanitized observations, frequency, and sources. Do not provide customer identifiers.
+    validations: {required: true}
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Primary impact
+      options: [Time, Cost, Access, Safety, Reliability, Opportunity]
+    validations: {required: true}
+  - type: input
+    id: baseline
+    attributes:
+      label: Measurable baseline
+      description: State the current value and unit, or explain why it is not yet measurable.
+    validations: {required: true}
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety and consent
+      options:
+        - label: I removed secrets, credentials, and sensitive personal or customer data.
+          required: true
+        - label: I understand submission does not authorize implementation or deployment.
+          required: true

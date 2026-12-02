@@ -7,6 +7,19 @@ servers:
   - url: https://example.invalid/api/v1
     description: Non-routable placeholder; no live API is connected.
 paths:
+  /nsdlc/requests:
+    get:
+      summary: List sanitized lifecycle traceability records
+      operationId: listNsdlcRequests
+      responses:
+        '200':
+          description: Public traceability summaries with no customer-identifying data
+    post:
+      summary: Validate a problem-discovery request candidate
+      operationId: validateNsdlcRequest
+      responses:
+        '202': { description: Candidate accepted for validation, not authorized for implementation }
+        '400': { description: Invalid or incomplete traceability }
   /problems:
     get:
       summary: List sanitized problem-discovery examples
